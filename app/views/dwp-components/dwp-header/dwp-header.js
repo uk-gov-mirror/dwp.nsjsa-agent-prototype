@@ -213,7 +213,7 @@ if (detect) return;
           // for ex.) all use of eval or Function costructor throws an exception.
           // However in all of these environments Function.prototype.bind exists
           // and so this code will never be executed.
-          bound = Function('binder', 'return function (' + boundArgs.join(',') + '){ return binder.apply(this, arguments); }')(binder);
+          
 
           if (target.prototype) {
               Empty.prototype = target.prototype;
